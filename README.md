@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="E-san AI: a first CNN on NDVI rasters" width="100%">
+  <img src="docs/images/truecolor_ndvi.jpg" alt="Farmland near Khon Kaen in true colour and as NDVI, Sentinel-2, December 2024" width="100%">
 </p>
+<p align="center"><sub>What the model reads: a real Sentinel-2 scene near Khon Kaen and the NDVI made from it. The darker the green, the more plant signal.</sub></p>
 
 <p align="center">
   <img alt="data" src="https://img.shields.io/badge/data-NDVI%20GeoTIFF-222222?style=flat-square">
@@ -21,6 +22,8 @@
 NDVI tells you how green a place is, but turning a stack of NDVI images into a decision, plant or not, is a classification problem. This notebook was a first attempt at doing that with a convolutional network instead of a fixed threshold.
 
 ## How it works
+
+<img src="docs/images/hero.png" alt="E-san AI: a first CNN on NDVI rasters" width="100%">
 
 ![NDVI GeoTIFFs, compare, label, CNN, sigmoid output. Diagram by the author.](docs/images/pipeline.png)
 
@@ -48,7 +51,7 @@ e_san_ai.py      the same code exported as a script
 
 - It predicts one label per patch, so the map is only as fine as the patch size. A segmentation model would give per pixel labels.
 - There is no held out evaluation yet.
-- Later work on land cover segmentation is in [LandCover_U-Net](https://github.com/Teera235/LandCover_U-Net).
+- Later work on land cover segmentation is in [LandCover_U-Net](https://github.com/Teera235/landcover-unet-landsat).
 
 ## Credits
 
